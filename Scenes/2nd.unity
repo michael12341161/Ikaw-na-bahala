@@ -4263,7 +4263,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: fd263580416b3d24089b66565ac4b369, type: 3}
+  m_Sprite: {fileID: 21300000, guid: c8484c5ed6e2e92468053d4b4f28b165, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -4290,14 +4290,14 @@ RectTransform:
   m_GameObject: {fileID: 558726725}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 2.07349, y: 2.07349, z: 2.07349}
+  m_LocalScale: {x: 1.0032722, y: 1.0032722, z: 1.0032722}
   m_Children: []
   m_Father: {fileID: 307499845}
   m_RootOrder: 2
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 434, y: 312}
+  m_AnchoredPosition: {x: 79, y: -323.9}
   m_SizeDelta: {x: 160, y: 62.299934}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &565025336
@@ -5951,18 +5951,18 @@ MonoBehaviour:
   rightEdge: {fileID: 155524570}
   useEdgeTransforms: 1
   patrolDistance: 6
-  patrolSpeed: 18
+  patrolSpeed: 40
   acceleration: 12
   chasePlayerOnSpawn: 1
   chaseOnlyWhenPermanentSpawn: 1
-  chaseSpeed: 25
+  chaseSpeed: 40
   chaseStopDistance: 1
   restrictChaseToSpawnArea: 1
   chaseAreaPadding: 100
   restrictChaseToSpawnY: 1
   spawnAreaMaxYOffset: 6
   fallbackSpawnAreaHalfWidth: 3
-  detectionRange: 100
+  detectionRange: 400
   stopChaseExtraRange: 1.5
   detectionCheckInterval: 0.12
   allowChaseOutsideSpawnArea: 1
@@ -7432,7 +7432,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &1101894842
 RectTransform:
   m_ObjectHideFlags: 0
@@ -7442,14 +7442,14 @@ RectTransform:
   m_GameObject: {fileID: 1101894841}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 1.1321801, y: 1.1321801, z: 1.1321801}
   m_Children: []
   m_Father: {fileID: 307499845}
   m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 79, y: -4.0795}
+  m_AnchoredPosition: {x: 79, y: 0}
   m_SizeDelta: {x: 950, y: 694.459}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &1101894843
@@ -7479,7 +7479,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: b6fcfbed8b184934f90565974aa71fe4, type: 3}
+  m_Sprite: {fileID: 21300000, guid: c5b80a60573ec1e4789e8cbce5634d14, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -14223,8 +14223,8 @@ MonoBehaviour:
   enemy: {fileID: 984554433}
   spawnPoint: {fileID: 326571183}
   spawnDelay: 0
-  spawnDelayMinutes: 2
-  spawnDelaySeconds: 0
+  spawnDelayMinutes: 1
+  spawnDelaySeconds: 30
   timerText: {fileID: 246903446}
   warningThresholdSeconds: 3
   label: Peta Peta is coming in.
